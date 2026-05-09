@@ -1,0 +1,102 @@
+{
+  "date": "2026-05-09",
+  "baseline": "primera ejecucion; no hay historico previo",
+  "changes": [
+    {
+      "competitor": "MarketLabs",
+      "source": "https://marketlabs.es/",
+      "change": "Posicionamiento muy agresivo de IA en WhatsApp, llamada de 15 minutos y recursos gratuitos 2026.",
+      "evidence": "Landing publica con IA WhatsApp, garantia de facturacion, recursos de agenda llena y casos con cifras.",
+      "impact": "Amenaza directa al territorio de Aurea Flow: respuesta instantanea y conversion desde WhatsApp.",
+      "priority": "Alta"
+    },
+    {
+      "competitor": "360 Clinic Consulting",
+      "source": "https://www.360clinicconsulting.com/",
+      "change": "Oferta de captacion + call center + pago por resultados.",
+      "evidence": "Promete primeras visitas con necesidad de tratamiento, teleoperadores y CRM/IA/reporting.",
+      "impact": "Compite contra la parte post-lead y seguimiento, no solo contra anuncios.",
+      "priority": "Alta"
+    },
+    {
+      "competitor": "Doctor Marketing Digital",
+      "source": "https://doctormarketing.digital/sistema-de-atraccion-de-pacientes-premium/",
+      "change": "Landing premium con precio, Calendly, WhatsApp, CRM e integracion anunciada en ClinicSay.",
+      "evidence": "La pagina indica que ya no acepta proyectos independientes y redirige al nuevo software.",
+      "impact": "Puede quedar un hueco temporal de posicionamiento que Aurea puede ocupar con rapidez.",
+      "priority": "Alta"
+    },
+    {
+      "competitor": "Sayonara",
+      "source": "https://sayonara.es/clinicas/estetica/",
+      "change": "Packs y precios publicos para clinicas esteticas con filtro >250k EUR/ano.",
+      "evidence": "SEO, Ads, redes y captacion 360 desde importes mensuales visibles.",
+      "impact": "Reduce friccion de compra; Aurea debe clarificar entrada comercial sin competir por precio.",
+      "priority": "Media"
+    },
+    {
+      "competitor": "Roimaiori",
+      "source": "https://roimaiori.com/agencia-de-marketing-digital-para-clinicas-de-medicina-estetica/",
+      "change": "Mensaje explicitamente centrado en seguimiento por WhatsApp, email y CRM.",
+      "evidence": "Reconoce que el sector pierde leads por falta de seguimiento y respuestas lentas.",
+      "impact": "Amenaza por cercania conceptual con Aurea; oportunidad de diferenciar por agenda y no-show.",
+      "priority": "Alta"
+    },
+    {
+      "competitor": "Mas Pacientes Estetica",
+      "source": "https://marketingestetica.es/",
+      "change": "Empuje de GEO/posicionamiento en IA y guia gratuita de duplicar pacientes.",
+      "evidence": "Menu de posicionamiento para GEO, blog de contenido educativo y popup de guia.",
+      "impact": "Puede captar demanda organica que Aurea todavia no esta captando.",
+      "priority": "Alta"
+    },
+    {
+      "competitor": "STAMINA",
+      "source": "https://conseguirpacientes.com/marketing-clinica-estetica/",
+      "change": "Formulario cualificador por empleados/facturacion y enlaces para resumir con IA.",
+      "evidence": "Pide empleados y facturacion anual; CTA de resumen con ChatGPT/Google/Claude/Grok.",
+      "impact": "Mejora cualificacion B2B y autoridad para busquedas con IA.",
+      "priority": "Media"
+    },
+    {
+      "competitor": "ClinicGrowth",
+      "source": "https://clinicgrowth.es/",
+      "change": "Test/calculadora conectado a LeadConnector y narrativa de sistema en 4 semanas.",
+      "evidence": "FAQ detalla estrategia, grabacion, proceso de ventas y primeras citas en la cuarta semana.",
+      "impact": "Aurea deberia tener un diagnostico interactivo propio orientado a fugas de agenda.",
+      "priority": "Alta"
+    },
+    {
+      "competitor": "Playmedic",
+      "source": "https://www.playmedic.com/",
+      "change": "Menu de IA para clinicas y captacion, pero pagina con enlaces externos no relacionados.",
+      "evidence": "Se observaron enlaces de casino/apuestas ajenos al negocio en la pagina consultada.",
+      "impact": "Aurea puede ganar confianza con una web tecnica limpia y mensajes verificables.",
+      "priority": "Media"
+    },
+    {
+      "competitor": "Agencia Fenix",
+      "source": "https://agenciafenix.es/",
+      "change": "Prueba social masiva en vertical medico-estetico.",
+      "evidence": "Testimonios de clinicas, doctores y proyectos medico-esteticos en la landing.",
+      "impact": "Aurea necesita elevar prueba social con casos concretos y testimonios por rol.",
+      "priority": "Media"
+    },
+    {
+      "competitor": "Marketing Medico",
+      "source": "https://www.marketingmedico.es/",
+      "change": "Resenas recientes 2026 y contenidos sobre nuevos pacientes/ChatGPT.",
+      "evidence": "Resenas fechadas en abril-mayo 2026 y articulos 2026.",
+      "impact": "Aurea debe publicar actividad reciente para parecer vigente.",
+      "priority": "Media"
+    },
+    {
+      "competitor": "Quality Clinic Consulting",
+      "source": "https://qualityclinicconsulting.es/",
+      "change": "Uso fuerte de sistemas/procesos y rechazo de vendehumos.",
+      "evidence": "Landing y resenas atacan cursos online y consultoria superficial.",
+      "impact": "Aurea puede adoptar lenguaje de proceso operativo sin sonar a agencia.",
+      "priority": "Media"
+    }
+  ]
+}

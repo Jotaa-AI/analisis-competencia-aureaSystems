@@ -1,0 +1,420 @@
+{
+  "date": "2026-05-09",
+  "opportunities": {
+    "executive_summary": [
+      "Aurea debe pasar de 'tenemos buen sistema' a demostrarlo con una landing de conversion: tiempos, pasos, prueba y CTA.",
+      "La competencia esta migrando de agencia a sistema. MarketLabs, 360 Clinic Consulting, Doctor Marketing/Roimaiori y ClinicGrowth son los que mas se acercan al territorio Aurea.",
+      "El hueco defendible de Aurea: no-show, confirmacion, asistencia a consulta y seguimiento desde interesado hasta visita asistida en medicina estetica facial."
+    ],
+    "top_opportunities": [
+      "Crear diagnostico gratuito de fugas de agenda: respuesta WhatsApp, cualificacion, agenda, confirmacion, show-up.",
+      "Lanzar landing Aurea Flow con promesa medible: 'de interesado a cita confirmada en menos de 1 minuto'.",
+      "Publicar casos con metricas operativas, no solo leads: tiempo de respuesta, tasa de cita, tasa de asistencia, no-shows reducidos."
+    ],
+    "top_threats": [
+      "MarketLabs: IA WhatsApp + facturacion + recursos + llamada rapida.",
+      "360 Clinic Consulting: call center, seguimiento y pago por resultados.",
+      "Doctor Marketing / ClinicSay y Roimaiori: CRM, WhatsApp, automatizacion y sistema de alto valor."
+    ],
+    "actions_this_week": [
+      {
+        "action": "Redisenar la landing de Aurea Flow alrededor de 'visita asistida', no 'leads'.",
+        "why": "Es el territorio menos ocupado y mas defendible.",
+        "difficulty": "Media",
+        "impact": "Alto",
+        "time": "1-2 dias",
+        "priority": "Alta"
+      },
+      {
+        "action": "Crear test gratuito de 8 preguntas: 'Cuantas citas pierde tu clinica por no responder/confirmar a tiempo'.",
+        "why": "ClinicGrowth y 360 usan diagnostico; Aurea necesita captacion propia.",
+        "difficulty": "Media",
+        "impact": "Alto",
+        "time": "1 dia",
+        "priority": "Alta"
+      },
+      {
+        "action": "Abrir calendario publico de 15 minutos con preguntas previas.",
+        "why": "MarketLabs reduce friccion; Aurea debe facilitar reunion.",
+        "difficulty": "Baja",
+        "impact": "Alto",
+        "time": "2 horas",
+        "priority": "Alta"
+      },
+      {
+        "action": "Preparar 3 anuncios de problema: WhatsApps sin respuesta, no-shows, recepcion saturada.",
+        "why": "Atacan dolores concretos que otros no explotan juntos.",
+        "difficulty": "Media",
+        "impact": "Alto",
+        "time": "1 dia",
+        "priority": "Alta"
+      },
+      {
+        "action": "Crear dashboard demo con metricas de Aurea Flow.",
+        "why": "Arimetrics y Doctor Marketing venden control; Aurea debe visualizarlo.",
+        "difficulty": "Media",
+        "impact": "Medio-alto",
+        "time": "1-2 dias",
+        "priority": "Alta"
+      },
+      {
+        "action": "Publicar un caso anonimo con antes/despues operativo.",
+        "why": "Agencia Fenix y MarketLabs ganan por prueba social.",
+        "difficulty": "Media",
+        "impact": "Alto",
+        "time": "1 dia",
+        "priority": "Alta"
+      },
+      {
+        "action": "Escribir guia descargable: 'Reducir no-shows en medicina estetica facial'.",
+        "why": "Pocos competidores lideran este angulo.",
+        "difficulty": "Media",
+        "impact": "Medio-alto",
+        "time": "1 dia",
+        "priority": "Media"
+      },
+      {
+        "action": "Crear secuencia de 5 mensajes WhatsApp no invasivos para pacientes indecisos.",
+        "why": "Mas Pacientes ya aborda indecision; Aurea puede operativizarlo.",
+        "difficulty": "Baja",
+        "impact": "Medio",
+        "time": "3 horas",
+        "priority": "Media"
+      },
+      {
+        "action": "Publicar comparativa: agencia de anuncios vs sistema comercial de agenda.",
+        "why": "Refuerza diferenciacion frente a agencia tradicional.",
+        "difficulty": "Baja",
+        "impact": "Alto",
+        "time": "3 horas",
+        "priority": "Alta"
+      },
+      {
+        "action": "Construir lista de 30 clinicas facial premium con senales de inversion publicitaria.",
+        "why": "Convierte inteligencia en pipeline.",
+        "difficulty": "Media",
+        "impact": "Alto",
+        "time": "1 dia",
+        "priority": "Alta"
+      },
+      {
+        "action": "Crear prueba visual del flujo: anuncio -> WhatsApp -> cualificacion -> agenda -> confirmacion.",
+        "why": "Hace tangible el sistema.",
+        "difficulty": "Media",
+        "impact": "Alto",
+        "time": "1 dia",
+        "priority": "Alta"
+      },
+      {
+        "action": "Usar filtro de cualificacion en formulario: tratamientos foco, equipo recepcion, no-shows, respuesta media.",
+        "why": "Mejora calidad de reuniones.",
+        "difficulty": "Baja",
+        "impact": "Medio",
+        "time": "2 horas",
+        "priority": "Media"
+      }
+    ],
+    "content_ideas": {
+      "linkedin": [
+        "Por que una clinica facial no necesita mas leads si tarda 3 horas en responder WhatsApp.",
+        "La metrica que ninguna agencia te ensena: coste por visita asistida.",
+        "Agenda llena no significa agenda rentable: como detectar huecos, cancelaciones y no-shows.",
+        "Lo que aprende Aurea de analizar 19 competidores de marketing medico-estetico.",
+        "Agencia de anuncios vs sistema comercial: diferencias que afectan a caja cada semana."
+      ],
+      "instagram": [
+        "Reel: 3 senales de que tu recepcion esta perdiendo pacientes de estetica facial.",
+        "Post: Antes/despues del recorrido de un lead con y sin confirmacion automatica.",
+        "Carrusel: 7 mensajes de WhatsApp que convierten sin parecer insistente.",
+        "Reel: Que pasa en los primeros 60 segundos despues de que alguien pide informacion.",
+        "Post testimonial: 'menos huecos, mas consultas asistidas' con metrica concreta."
+      ],
+      "carousels": [
+        "De lead a visita asistida: los 6 puntos donde se pierde dinero.",
+        "No-show en medicina estetica facial: causas, coste y como reducirlo.",
+        "Checklist para saber si tu clinica necesita sistema comercial o solo anuncios."
+      ],
+      "short_videos": [
+        "Simulacion en pantalla: paciente pregunta por Botox y Aurea responde/cualifica/agenda.",
+        "Comparativa cronometro: recepcion manual vs WhatsApp Aurea en menos de un minuto.",
+        "Mini auditoria de una landing de clinica: CTA, formulario, WhatsApp y confirmacion."
+      ],
+      "email": [
+        "Asunto: El lead que no respondes en 60 segundos ya esta comparando otra clinica.",
+        "Asunto: Por que tus no-shows no son un problema de educacion del paciente.",
+        "Asunto: 5 preguntas para saber si tu agenda depende demasiado de recepcion."
+      ]
+    },
+    "risks": [
+      {
+        "level": "Alto",
+        "competitor": "MarketLabs",
+        "why": "Combina captacion, IA WhatsApp, facturacion y recursos; lenguaje muy parecido a sistema comercial.",
+        "action": "Diferenciar por no-show, asistencia y especificidad facial; lanzar diagnostico propio esta semana."
+      },
+      {
+        "level": "Alto",
+        "competitor": "360 Clinic Consulting",
+        "why": "Ataca seguimiento y conversion con call center y pago por resultados.",
+        "action": "Mostrar que Aurea reduce dependencia humana con automatizacion y confirmacion medible."
+      },
+      {
+        "level": "Alto",
+        "competitor": "Roimaiori / Doctor Marketing",
+        "why": "Hablan de WhatsApp, email, CRM y automatizacion.",
+        "action": "Productizar Aurea Flow con entregables, tiempos y pantallas del flujo real."
+      },
+      {
+        "level": "Medio",
+        "competitor": "ClinicGrowth",
+        "why": "Muy fuerte en creatividad, test y narrativa de pacientes de calidad.",
+        "action": "Crear test/calculadora Aurea centrada en citas asistidas."
+      },
+      {
+        "level": "Medio",
+        "competitor": "Mas Pacientes / STAMINA",
+        "why": "Captan demanda organica con SEO/GEO/IA y contenidos.",
+        "action": "Publicar pilar SEO sobre no-shows y WhatsApp en medicina estetica facial."
+      },
+      {
+        "level": "Bajo",
+        "competitor": "ATRES / TMedia / Mood / Esteticas Plus",
+        "why": "Mas generalistas o SEO commodities.",
+        "action": "No competir en amplitud; reforzar especializacion y proceso medible."
+      }
+    ]
+  },
+  "ads_relevant": [
+    {
+      "competitor": "MarketLabs",
+      "platform": "Instagram / Meta declarado en landing",
+      "copy": "Captacion de clientes premium y facturacion incremental para clinicas.",
+      "creative": "Seccion de anuncios propios, videos profesionales y casos economicos.",
+      "cta": "Llamada de estrategia 15 minutos",
+      "landing": "https://marketlabs.es/",
+      "promise": "+18.000 EUR/mes y pacientes premium; no verificado como anuncio activo en Meta.",
+      "learn": "Aurea debe vender el coste por cita asistida, no solo CPL."
+    },
+    {
+      "competitor": "ClinicGrowth",
+      "platform": "Meta/ads declarado en landing",
+      "copy": "Anuncios diferenciales grabados en clinica y pacientes de calidad.",
+      "creative": "Produccion in situ; mensaje 'anuncios como el 0.1%'.",
+      "cta": "Realizar test",
+      "landing": "https://clinicgrowth.es/",
+      "promise": "Primeras citas en la cuarta semana segun FAQ.",
+      "learn": "Crear piezas propias con demostracion del flujo WhatsApp-agenda-confirmacion."
+    },
+    {
+      "competitor": "Mas Pacientes Estetica",
+      "platform": "Google Ads / Meta Ads declarado",
+      "copy": "Citas de pacientes realmente interesados en operarse.",
+      "creative": "Landing SEO + popup guia + WhatsApp visible.",
+      "cta": "Consigue mas cirugias al mes",
+      "landing": "https://marketingestetica.es/",
+      "promise": "Mas citas cualificadas para cirugia estetica.",
+      "learn": "Separar leads informativos de pacientes con intencion alta mediante formularios."
+    },
+    {
+      "competitor": "Doctor Marketing Digital",
+      "platform": "Ads + landing + WhatsApp/email funnel declarado",
+      "copy": "Pacientes de alto valor bajo demanda.",
+      "creative": "Oferta premium con valor de mercado, precio y cupos limitados.",
+      "cta": "Reservar reunion estrategica",
+      "landing": "https://doctormarketing.digital/sistema-de-atraccion-de-pacientes-premium/",
+      "promise": "3x citas en 6 meses y ROI medio declarado; no verificado externamente.",
+      "learn": "Aurea puede empaquetar entregables y plazos de implantacion."
+    },
+    {
+      "competitor": "Sayonara",
+      "platform": "Google Ads / Social Ads declarado",
+      "copy": "Packs para llenar agenda con SEO y PPC.",
+      "creative": "Tabla de precios, packs y FAQ.",
+      "cta": "Auditoria gratis",
+      "landing": "https://sayonara.es/clinicas/estetica/",
+      "promise": "Primeras citas semana 2 y +30% citas mes 3 segun FAQ.",
+      "learn": "La transparencia de precios reduce friccion; Aurea puede clarificar entrada sin abaratarse."
+    },
+    {
+      "competitor": "Roimaiori",
+      "platform": "Google Ads / Social Ads declarado",
+      "copy": "Pacientes cualificados con seguimiento por WhatsApp, email y CRM.",
+      "creative": "Landing de medicina estetica con lista de tratamientos y automatizaciones.",
+      "cta": "Hablemos",
+      "landing": "https://roimaiori.com/agencia-de-marketing-digital-para-clinicas-de-medicina-estetica/",
+      "promise": "Aumento de pacientes en 2-4 semanas segun FAQ.",
+      "learn": "Aurea debe defender el seguimiento como sistema cerrado hasta asistencia."
+    }
+  ],
+  "posts_relevant": [
+    {
+      "competitor": "ClinicGrowth",
+      "social": "Blog",
+      "topic": "Captar pacientes nuevos cada mes con sistema automatizado",
+      "format": "Articulo educativo",
+      "reason": "Ataca dependencia de Instagram y boca a boca.",
+      "adapt": "LinkedIn: 'Tu problema no son los leads: es el tiempo entre WhatsApp y cita confirmada'."
+    },
+    {
+      "competitor": "MarketLabs",
+      "social": "Blog/recursos",
+      "topic": "Embudo de lead a cliente recurrente 2026",
+      "format": "Guia/recurso",
+      "reason": "Enlaza captacion con retencion y automatizacion.",
+      "adapt": "Carrusel Aurea: 'De lead a visita asistida: 7 puntos donde se pierde agenda'."
+    },
+    {
+      "competitor": "Mas Pacientes Estetica",
+      "social": "Blog",
+      "topic": "Responder a pacientes indecisos sin parecer insistente",
+      "format": "Articulo tactico",
+      "reason": "Resuelve objecion real de seguimiento.",
+      "adapt": "Email Aurea: plantilla de seguimiento WhatsApp sin presionar ni bajar precio."
+    },
+    {
+      "competitor": "Marketing Medico",
+      "social": "Blog",
+      "topic": "Conseguir nuevos pacientes en 2026",
+      "format": "Guia",
+      "reason": "SEO evergreen de alta intencion.",
+      "adapt": "Articulo Aurea: 'Como conseguir mas visitas asistidas en medicina estetica facial en 2026'."
+    },
+    {
+      "competitor": "TMedia Global",
+      "social": "Blog",
+      "topic": "Google Ads y SEO para medicina estetica",
+      "format": "Articulo SEO largo",
+      "reason": "Captura busquedas informacionales.",
+      "adapt": "Articulo Aurea centrado en 'coste de un lead no respondido en 60 segundos'."
+    },
+    {
+      "competitor": "Wanaleads",
+      "social": "Blog",
+      "topic": "Kit Digital y estrategias para clinicas esteticas",
+      "format": "Blog educativo",
+      "reason": "Mantiene presencia organica sectorial.",
+      "adapt": "Post LinkedIn: 'Kit Digital no arregla una agenda con no-shows'."
+    }
+  ],
+  "interesting_messages": [
+    {
+      "phrase": "No importan los leads; importan nuevos pacientes y resultado.",
+      "competitor": "ClinicGrowth",
+      "source": "https://clinicgrowth.es/",
+      "why": "Reencuadra vanity metrics hacia negocio.",
+      "adapted": "No medimos solo leads: medimos citas confirmadas y visitas asistidas."
+    },
+    {
+      "phrase": "Paga solo por resultados.",
+      "competitor": "360 Clinic Consulting",
+      "source": "https://www.360clinicconsulting.com/",
+      "why": "Reduce riesgo percibido.",
+      "adapted": "Diagnostico gratuito de fugas; despues pagas por activar un sistema medible, no por horas."
+    },
+    {
+      "phrase": "Pacientes ideales, no cualquiera.",
+      "competitor": "Doctor Marketing Digital",
+      "source": "https://doctormarketing.digital/sistema-de-atraccion-de-pacientes-premium/",
+      "why": "Eleva calidad y ticket.",
+      "adapted": "Interesados cualificados para tratamientos faciales, no conversaciones que saturan recepcion."
+    },
+    {
+      "phrase": "Agenda con menos huecos.",
+      "competitor": "STAMINA",
+      "source": "https://conseguirpacientes.com/marketing-clinica-estetica/",
+      "why": "Habla el idioma operativo de la clinica.",
+      "adapted": "Menos huecos y menos ausencias con confirmacion automatica antes de la visita."
+    },
+    {
+      "phrase": "Sistema, no campanas sueltas.",
+      "competitor": "MarketLabs / Roimaiori",
+      "source": "https://marketlabs.es/",
+      "why": "Diferencia de agencia tradicional.",
+      "adapted": "Aurea Flow no es una campana: es el circuito que responde, cualifica, agenda y confirma."
+    },
+    {
+      "phrase": "No decides colorines; decides ganar pacientes.",
+      "competitor": "Sayonara",
+      "source": "https://sayonara.es/clinicas/estetica/",
+      "why": "Contrasta estetica superficial con negocio.",
+      "adapted": "No necesitas mas contenido bonito si tus WhatsApps se quedan sin seguimiento."
+    },
+    {
+      "phrase": "El paciente estetico no decide en el primer clic.",
+      "competitor": "Roimaiori",
+      "source": "https://roimaiori.com/agencia-de-marketing-digital-para-clinicas-de-medicina-estetica/",
+      "why": "Justifica nurturing y seguimiento.",
+      "adapted": "Cada consulta facial necesita respuesta rapida y seguimiento educado hasta decision."
+    },
+    {
+      "phrase": "Efectivo, no milagroso.",
+      "competitor": "MyNucleo",
+      "source": "https://mynucleo.com/",
+      "why": "Baja resistencia a promesas agresivas.",
+      "adapted": "Sin promesas magicas: respuesta en menos de un minuto, agenda y confirmacion medibles."
+    }
+  ],
+  "offers_lead_magnets": [
+    {
+      "competitor": "ClinicGrowth",
+      "offer": "Sistema de publicidad y ventas",
+      "leadMagnet": "Test/calculadora",
+      "cta": "Realizar test",
+      "strengths": "Interactivo y muy orientado a resultado.",
+      "weaknesses": "No se ve output sin completar datos.",
+      "idea": "Test Aurea de 'fugas de agenda y no-show' con score descargable."
+    },
+    {
+      "competitor": "Mas Pacientes Estetica",
+      "offer": "Marketing para cirugia estetica",
+      "leadMagnet": "Guia gratuita para duplicar pacientes",
+      "cta": "Quiero la guia",
+      "strengths": "Capta email sin exigir telefono en popup.",
+      "weaknesses": "Claim agresivo si no se contextualiza.",
+      "idea": "Guia: '10 seguimientos de WhatsApp para convertir interesados en consultas asistidas'."
+    },
+    {
+      "competitor": "MarketLabs",
+      "offer": "Sistema llave en mano con IA WhatsApp",
+      "leadMagnet": "Recursos gratis 2026",
+      "cta": "Llamada 15 mins",
+      "strengths": "Muy alineado con dolor de agenda.",
+      "weaknesses": "Promesas economicas fuertes.",
+      "idea": "Recurso Aurea: calculadora de coste de no-show mensual."
+    },
+    {
+      "competitor": "Sayonara",
+      "offer": "Packs SEO/PPC/captacion",
+      "leadMagnet": "Auditoria gratuita",
+      "cta": "Quiero mi auditoria",
+      "strengths": "Precios visibles.",
+      "weaknesses": "Puede percibirse commodity.",
+      "idea": "Auditoria sin coste de 'tiempo de respuesta y asistencia'."
+    },
+    {
+      "competitor": "Doctor Marketing Digital",
+      "offer": "Sistema premium de atraccion",
+      "leadMagnet": "Calendly + catalogo de spots",
+      "cta": "Reservar reunion",
+      "strengths": "Pack cerrado y premium.",
+      "weaknesses": "Estado actual incierto por ClinicSay.",
+      "idea": "Pack Aurea Flow con implantacion en 14 dias y entregables claros."
+    },
+    {
+      "competitor": "MyNucleo",
+      "offer": "Marketing digital salud estetica",
+      "leadMagnet": "Newsletter y guias",
+      "cta": "Enviar / hablamos",
+      "strengths": "Nutricion de demanda a largo plazo.",
+      "weaknesses": "Menos urgencia comercial.",
+      "idea": "Newsletter quincenal para gerentes: 'Agenda facial sin huecos'."
+    }
+  ],
+  "limitations": [
+    "No se envio ningun formulario ni se activo ningun contacto comercial. Muchos formularios requieren telefono y no se proporciono un numero de prueba.",
+    "Meta Ads Library se consulto con capturas para ClinicGrowth, MarketLabs y Sayonara. Las busquedas por palabra clave devolvieron resultados ruidosos/no atribuibles o sin coincidencias; por rigor, no se cuentan como anuncios activos de competidor.",
+    "Instagram, LinkedIn, TikTok y YouTube se registraron cuando aparecen enlazados en webs oficiales, pero el acceso completo a posts/interacciones puede requerir sesion o estar limitado.",
+    "No hay baseline historico previo en este repositorio; 'cambios detectados hoy' significa hallazgos relevantes observados en esta primera ejecucion, no diferencias contra una captura anterior.",
+    "Las metricas de competidores se tratan como claims publicos no verificados salvo que se indique lo contrario."
+  ]
+}
